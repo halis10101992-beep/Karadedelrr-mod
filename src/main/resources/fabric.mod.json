@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "kara_dedeler",
+  "version": "1.0.0",
+  "name": "Kara Dedeler",
+  "description": "1988 Davutlu Köyü urban legends 15-day survival horror mod.",
+  "authors": [
+    "halis10101992-beep"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.karadedeler.mod.fabric.KaraDedelerFabricMod"
+    ]
+  }
+}

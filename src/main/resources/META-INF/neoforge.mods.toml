@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[21,)"
+license="MIT"
+
+[[mods]]
+modId="kara_dedeler"
+version="1.0.0"
+displayName="Kara Dedeler"
+description='''1988 Davutlu Köyü urban legends 15-day survival horror mod.'''
+authors="halis10101992-beep"
